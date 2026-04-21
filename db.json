@@ -1,0 +1,681 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Ahmed Hassan",
+      "email": "ahmed@shopzone.com",
+      "password": "12345678",
+      "role": "user"
+    },
+    {
+      "id": "2",
+      "name": "Sara Mohamed",
+      "email": "sara@shopzone.com",
+      "password": "abcdefgh",
+      "role": "admin"
+    },
+    {
+      "id": "3",
+      "name": "Omar Ali",
+      "email": "omar@shopzone.com",
+      "password": "omar1234",
+      "role": "user"
+    },
+    {
+      "id": "4",
+      "name": "Nour Ibrahim",
+      "email": "nour@shopzone.com",
+      "password": "nour5678",
+      "role": "user"
+    },
+    {
+      "id": "5",
+      "name": "Youssef Khaled",
+      "email": "youssef@shopzone.com",
+      "password": "youssef1",
+      "role": "admin"
+    },
+    {
+      "name": "Omar Ali",
+      "email": "omar@shopzone.com",
+      "password": "omar1234",
+      "role": "user",
+      "id": "1OjcfBoisHI"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Wireless Headphones",
+      "price": 1299,
+      "category": "Electronics",
+      "stock": 15,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "2",
+      "name": "Smart Watch Pro",
+      "price": 2499,
+      "category": "Electronics",
+      "stock": 8,
+      "rating": 4.8,
+      "image": "https://m.media-amazon.com/images/I/71vXbvxHC0L._AC_SX679_.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Running Shoes",
+      "price": 899,
+      "category": "Sports",
+      "stock": 25,
+      "rating": 4.2,
+      "image": "https://m.media-amazon.com/images/I/81qkaf9ErmL._AC_SY695_.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Leather Jacket",
+      "price": 1899,
+      "category": "Fashion",
+      "stock": 0,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "5",
+      "name": "Coffee Maker Deluxe",
+      "price": 599,
+      "category": "Home",
+      "stock": 30,
+      "rating": 3.9,
+      "image": "https://m.media-amazon.com/images/I/61D9GtphxuL._AC_SL1500_.jpg"
+    },
+    {
+      "id": "6",
+      "name": "Yoga Mat Premium",
+      "price": 349,
+      "category": "Sports",
+      "stock": 50,
+      "rating": 4.3,
+      "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "7",
+      "name": "Designer Sunglasses",
+      "price": 750,
+      "category": "Fashion",
+      "stock": 12,
+      "rating": 4.1,
+      "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "8",
+      "name": "Smart LED Lamp",
+      "price": 450,
+      "category": "Home",
+      "stock": 20,
+      "rating": 4.4,
+      "image": "https://m.media-amazon.com/images/I/61SUYGk581L._AC_SL1500_.jpg"
+    },
+    {
+      "id": "9",
+      "name": "Bluetooth Speaker",
+      "price": 899,
+      "category": "Electronics",
+      "stock": 18,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "10",
+      "name": "Gaming Keyboard RGB",
+      "price": 1599,
+      "category": "Electronics",
+      "stock": 10,
+      "rating": 4.9,
+      "image": "https://m.media-amazon.com/images/I/71UnL+fUeWL._AC_UY327_FMwebp_QL65_.jpg?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "11",
+      "name": "4K Webcam Pro",
+      "price": 1199,
+      "category": "Electronics",
+      "stock": 7,
+      "rating": 4.3,
+      "image": "https://m.media-amazon.com/images/I/71YNuDTQyxL._AC_UY327_FMwebp_QL65_.jpg?w=200&h=100&fit=crop"
+    },
+    {
+      "id": "12",
+      "name": "Wireless Mouse",
+      "price": 399,
+      "category": "Electronics",
+      "stock": 35,
+      "rating": 4,
+      "image": "https://m.media-amazon.com/images/I/71tqvuHgIlL._AC_UY327_FMwebp_QL65_.jpg?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "13",
+      "name": "USB-C Hub 7-in-1",
+      "price": 649,
+      "category": "Electronics",
+      "stock": 22,
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1625842268584-8f3296236761?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "14",
+      "name": "Noise Cancelling Earbuds",
+      "price": 1799,
+      "category": "Electronics",
+      "stock": 0,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "15",
+      "name": "Football Official Size",
+      "price": 299,
+      "category": "Sports",
+      "stock": 40,
+      "rating": 4.1,
+      "image": "https://images.unsplash.com/photo-1614632537423-1e6c2e7e0aab?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "16",
+      "name": "Tennis Racket Pro",
+      "price": 1250,
+      "category": "Sports",
+      "stock": 9,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "17",
+      "name": "Dumbbell Set 20kg",
+      "price": 1499,
+      "category": "Sports",
+      "stock": 14,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "18",
+      "name": "Swimming Goggles",
+      "price": 199,
+      "category": "Sports",
+      "stock": 55,
+      "rating": 3.8,
+      "image": "https://images.unsplash.com/photo-1519315901367-f34ff9154487?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "19",
+      "name": "Cycling Helmet",
+      "price": 549,
+      "category": "Sports",
+      "stock": 16,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1541625602330-2277a4c46182?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20",
+      "name": "Boxing Gloves",
+      "price": 699,
+      "category": "Sports",
+      "stock": 0,
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "21",
+      "name": "Casual Sneakers",
+      "price": 1099,
+      "category": "Fashion",
+      "stock": 20,
+      "rating": 4.3,
+      "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "22",
+      "name": "Silk Scarf",
+      "price": 450,
+      "category": "Fashion",
+      "stock": 28,
+      "rating": 4,
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "23",
+      "name": "Denim Jeans Slim",
+      "price": 799,
+      "category": "Fashion",
+      "stock": 33,
+      "rating": 4.2,
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "24",
+      "name": "Classic Watch Gold",
+      "price": 3499,
+      "category": "Fashion",
+      "stock": 5,
+      "rating": 4.9,
+      "image": "https://m.media-amazon.com/images/I/71Dxd+FpqPL._AC_SX679_.jpg"
+    },
+    {
+      "id": "25",
+      "name": "Cotton T-Shirt Pack",
+      "price": 399,
+      "category": "Fashion",
+      "stock": 60,
+      "rating": 3.7,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "26",
+      "name": "Formal Shoes",
+      "price": 1599,
+      "category": "Fashion",
+      "stock": 0,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "27",
+      "name": "Air Purifier",
+      "price": 2299,
+      "category": "Home",
+      "stock": 11,
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "28",
+      "name": "Robot Vacuum Cleaner",
+      "price": 4999,
+      "category": "Home",
+      "stock": 4,
+      "rating": 4.8,
+      "image": "https://m.media-amazon.com/images/I/51U7lADbdbL._AC_SL1200_.jpg"
+    },
+    {
+      "id": "29",
+      "name": "Scented Candles Set",
+      "price": 249,
+      "category": "Home",
+      "stock": 45,
+      "rating": 4.2,
+      "image": "https://images.unsplash.com/photo-1602028915047-37269d1a73f7?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "30",
+      "name": "Throw Pillow Set",
+      "price": 349,
+      "category": "Home",
+      "stock": 38,
+      "rating": 4,
+      "image": "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "31",
+      "name": "Kitchen Blender Pro",
+      "price": 899,
+      "category": "Home",
+      "stock": 19,
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1570222094114-d054a817e56b?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "32",
+      "name": "Bedsheet Set Egyptian Cotton",
+      "price": 1299,
+      "category": "Home",
+      "stock": 15,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "33",
+      "name": "Wall Clock Modern",
+      "price": 399,
+      "category": "Home",
+      "stock": 0,
+      "rating": 3.9,
+      "image": "https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "34",
+      "name": "Electric Kettle",
+      "price": 349,
+      "category": "Home",
+      "stock": 42,
+      "rating": 4.3,
+      "image": "https://m.media-amazon.com/images/I/81kasfUEgcL._AC_UL480_FMwebp_QL65_.jpg?w=50&h=50&fit=crop"
+    },
+    {
+      "id": "35",
+      "name": "Portable Charger 20000mAh",
+      "price": 599,
+      "category": "Electronics",
+      "stock": 27,
+      "rating": 4.4,
+      "image": "https://m.media-amazon.com/images/I/81XbUQvrHUL._AC_UY327_FMwebp_QL65_.jpg"
+    },
+    {
+      "id": "36",
+      "name": "Laptop Stand Adjustable",
+      "price": 449,
+      "category": "Electronics",
+      "stock": 21,
+      "rating": 4.2,
+      "image": "https://m.media-amazon.com/images/I/71DQp57-ltL._AC_UY327_FMwebp_QL65_.jpg"
+    }
+  ],
+  "cart": [
+    {
+      "id": "1",
+      "userId": 1,
+      "productId": 1,
+      "quantity": 2,
+      "name": "Wireless Headphones",
+      "price": 1299
+    },
+    {
+      "id": "2",
+      "userId": 1,
+      "productId": 3,
+      "quantity": 1,
+      "name": "Running Shoes",
+      "price": 899
+    },
+    {
+      "id": "3",
+      "userId": 1,
+      "productId": 10,
+      "quantity": 1,
+      "name": "Gaming Keyboard RGB",
+      "price": 1599
+    },
+    {
+      "id": "4",
+      "userId": 2,
+      "productId": 28,
+      "quantity": 1,
+      "name": "Robot Vacuum Cleaner",
+      "price": 4999
+    },
+    {
+      "id": "5",
+      "userId": 2,
+      "productId": 24,
+      "quantity": 1,
+      "name": "Classic Watch Gold",
+      "price": 3499
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "userId": 1,
+      "total": 3748,
+      "status": "delivered",
+      "date": "2025-03-15",
+      "items": [
+        {
+          "productId": 2,
+          "name": "Smart Watch Pro",
+          "quantity": 1,
+          "price": 2499
+        },
+        {
+          "productId": 6,
+          "name": "Yoga Mat Premium",
+          "quantity": 2,
+          "price": 349
+        },
+        {
+          "productId": 29,
+          "name": "Scented Candles Set",
+          "quantity": 1,
+          "price": 249
+        },
+        {
+          "productId": 18,
+          "name": "Swimming Goggles",
+          "quantity": 1,
+          "price": 199
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "userId": 1,
+      "total": 5097,
+      "status": "processing",
+      "date": "2025-04-10",
+      "items": [
+        {
+          "productId": 10,
+          "name": "Gaming Keyboard RGB",
+          "quantity": 1,
+          "price": 1599
+        },
+        {
+          "productId": 24,
+          "name": "Classic Watch Gold",
+          "quantity": 1,
+          "price": 3499
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "userId": 1,
+      "total": 1648,
+      "status": "pending",
+      "date": "2025-04-16",
+      "items": [
+        {
+          "productId": 3,
+          "name": "Running Shoes",
+          "quantity": 1,
+          "price": 899
+        },
+        {
+          "productId": 7,
+          "name": "Designer Sunglasses",
+          "quantity": 1,
+          "price": 750
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "userId": 1,
+      "total": 899,
+      "status": "cancelled",
+      "date": "2025-02-20",
+      "items": [
+        {
+          "productId": 9,
+          "name": "Bluetooth Speaker",
+          "quantity": 1,
+          "price": 899
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "userId": 2,
+      "total": 7297,
+      "status": "delivered",
+      "date": "2025-03-28",
+      "items": [
+        {
+          "productId": 28,
+          "name": "Robot Vacuum Cleaner",
+          "quantity": 1,
+          "price": 4999
+        },
+        {
+          "productId": 27,
+          "name": "Air Purifier",
+          "quantity": 1,
+          "price": 2299
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "userId": 2,
+      "total": 2997,
+      "status": "processing",
+      "date": "2025-04-12",
+      "items": [
+        {
+          "productId": 17,
+          "name": "Dumbbell Set 20kg",
+          "quantity": 1,
+          "price": 1499
+        },
+        {
+          "productId": 16,
+          "name": "Tennis Racket Pro",
+          "quantity": 1,
+          "price": 1250
+        },
+        {
+          "productId": 29,
+          "name": "Scented Candles Set",
+          "quantity": 1,
+          "price": 249
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "userId": 3,
+      "total": 2198,
+      "status": "delivered",
+      "date": "2025-01-10",
+      "items": [
+        {
+          "productId": 21,
+          "name": "Casual Sneakers",
+          "quantity": 2,
+          "price": 1099
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "userId": 3,
+      "total": 4848,
+      "status": "pending",
+      "date": "2025-04-15",
+      "items": [
+        {
+          "productId": 2,
+          "name": "Smart Watch Pro",
+          "quantity": 1,
+          "price": 2499
+        },
+        {
+          "productId": 1,
+          "name": "Wireless Headphones",
+          "quantity": 1,
+          "price": 1299
+        },
+        {
+          "productId": 21,
+          "name": "Casual Sneakers",
+          "quantity": 1,
+          "price": 1099
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "userId": 4,
+      "total": 1548,
+      "status": "delivered",
+      "date": "2025-02-14",
+      "items": [
+        {
+          "productId": 5,
+          "name": "Coffee Maker Deluxe",
+          "quantity": 1,
+          "price": 599
+        },
+        {
+          "productId": 8,
+          "name": "Smart LED Lamp",
+          "quantity": 1,
+          "price": 450
+        },
+        {
+          "productId": 15,
+          "name": "Football Official Size",
+          "quantity": 1,
+          "price": 299
+        },
+        {
+          "productId": 18,
+          "name": "Swimming Goggles",
+          "quantity": 1,
+          "price": 199
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "userId": 4,
+      "total": 6298,
+      "status": "processing",
+      "date": "2025-04-14",
+      "items": [
+        {
+          "productId": 28,
+          "name": "Robot Vacuum Cleaner",
+          "quantity": 1,
+          "price": 4999
+        },
+        {
+          "productId": 32,
+          "name": "Bedsheet Set Egyptian Cotton",
+          "quantity": 1,
+          "price": 1299
+        }
+      ]
+    },
+    {
+      "userId": 3,
+      "total": 1798,
+      "status": "pending",
+      "date": "2026-04-19",
+      "items": [
+        {
+          "productId": "3",
+          "name": "Running Shoes",
+          "quantity": 2,
+          "price": 899
+        }
+      ],
+      "id": "-HNv7li8cUY"
+    },
+    {
+      "userId": 5,
+      "total": 2499,
+      "status": "pending",
+      "date": "2026-04-19",
+      "items": [
+        {
+          "productId": "2",
+          "name": "Smart Watch Pro",
+          "quantity": 1,
+          "price": 2499
+        }
+      ],
+      "id": "pQBg-5yeRtY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

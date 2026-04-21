@@ -1,0 +1,165 @@
+<div class="min-h-screen flex items-center justify-center px-4 py-12">
+  <div class="w-full max-w-md">
+    <div class="text-center mb-8 animate-fade-in-down">
+      <div
+        class="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 shadow-lg shadow-emerald-200 mb-4"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          class="h-10 w-10 text-white"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"
+          />
+        </svg>
+      </div>
+      <h1 class="text-3xl font-extrabold text-gray-800">Create Account</h1>
+      <p class="text-gray-500 mt-2">Join ShopZone and start shopping</p>
+    </div>
+
+    <div class="card p-8 animate-scale-in">
+      <form [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+        <div class="mb-5">
+          <label class="form-label" for="name">Full Name</label>
+          <input
+            type="text"
+            id="name"
+            formControlName="name"
+            class="input-field"
+            placeholder="Ahmed Hassan"
+          />
+          <div *ngIf="f['name'].touched && f['name'].errors" class="error-message">
+            <span *ngIf="f['name'].errors?.['required']">⚠️ Name is required</span>
+            <span *ngIf="f['name'].errors?.['minlength']">⚠️ Minimum 3 characters</span>
+          </div>
+        </div>
+
+        <div class="mb-5">
+          <label class="form-label" for="reg-email">Email Address</label>
+          <input
+            type="email"
+            id="reg-email"
+            formControlName="email"
+            class="input-field"
+            placeholder="you@example.com"
+          />
+          <div *ngIf="f['email'].touched && f['email'].errors" class="error-message">
+            <span *ngIf="f['email'].errors?.['required']">⚠️ Email is required</span>
+            <span *ngIf="f['email'].errors?.['email']">⚠️ Enter a valid email</span>
+          </div>
+        </div>
+
+        <div class="mb-5">
+          <label class="form-label" for="reg-password">Password</label>
+          <input
+            type="password"
+            id="reg-password"
+            formControlName="password"
+            class="input-field"
+            placeholder="••••••••"
+          />
+          <div *ngIf="f['password'].touched && f['password'].errors" class="error-message">
+            <span *ngIf="f['password'].errors?.['required']">⚠️ Password is required</span>
+            <span *ngIf="f['password'].errors?.['minlength']">⚠️ Minimum 8 characters</span>
+          </div>
+        </div>
+
+        <div class="mb-6">
+          <label class="form-label" for="confirmPassword">Confirm Password</label>
+          <input
+            type="password"
+            id="confirmPassword"
+            formControlName="confirmPassword"
+            class="input-field"
+            placeholder="••••••••"
+          />
+
+          <div
+            *ngIf="f['confirmPassword'].touched && f['confirmPassword'].errors"
+            class="error-message"
+          >
+            <span *ngIf="f['confirmPassword'].errors?.['required']"
+              >⚠️ Please confirm your password</span
+            >
+            <span *ngIf="f['confirmPassword'].errors?.['passwordMismatch']"
+              >⚠️ Passwords do not match</span
+            >
+          </div>
+        </div>
+
+        <div
+          *ngIf="errorMessage"
+          class="mb-4 p-4 bg-red-50 border border-red-200 rounded-xl animate-fade-in-down"
+        >
+          <div class="flex items-center gap-2 text-red-600 font-semibold text-sm">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+              />
+            </svg>
+            {{ errorMessage }}
+          </div>
+        </div>
+
+        <button
+          type="submit"
+          class="btn-success w-full text-lg py-3.5"
+          [disabled]="registerForm.invalid || isLoading"
+          [class.opacity-50]="registerForm.invalid || isLoading"
+        >
+          <span *ngIf="!isLoading">Create Account</span>
+          <span *ngIf="isLoading" class="flex items-center justify-center gap-2">
+            <svg
+              class="animate-spin h-5 w-5"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+            >
+              <circle
+                class="opacity-25"
+                cx="12"
+                cy="12"
+                r="10"
+                stroke="currentColor"
+                stroke-width="4"
+              ></circle>
+              <path
+                class="opacity-75"
+                fill="currentColor"
+                d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
+              ></path>
+            </svg>
+            Creating account...
+          </span>
+        </button>
+      </form>
+
+      <div class="mt-6 text-center">
+        <p class="text-gray-500">
+          Already have an account?
+          <a
+            routerLink="/login"
+            class="text-indigo-600 font-bold hover:text-indigo-700 transition-colors"
+          >
+            Sign in
+          </a>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
